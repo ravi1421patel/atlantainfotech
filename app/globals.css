@@ -150,3 +150,34 @@ button,a{-webkit-tap-highlight-color:transparent}
 .footer-legal{display:flex;gap:18px;}
 .footer-bottom .footer-legal a{display:inline-block;margin:0;}
 @media(max-width:560px){.brand-mark{width:42px;height:42px;padding:5px;}.brand-name{font-size:13px;}.brand small{font-size:7px;letter-spacing:.12em;}}
+
+
+/* Home page headings: clean, neutral tracking */
+.hero h1,
+.section-title h2,
+.about-copy h2,
+.cta-inner h2 {
+  letter-spacing: normal;
+}
+@media(max-width:560px) {
+  .hero h1,
+  .section-title h2,
+  .about-copy h2,
+  .cta-inner h2 {
+    letter-spacing: normal;
+  }
+}
+
+/* Portfolio cards enter with a subtle horizontal slide */
+@keyframes portfolioSlideIn {
+  from { opacity: 0; transform: translateX(26px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+.portfolio-card {
+  animation: portfolioSlideIn .65s cubic-bezier(.2,.75,.25,1) both;
+}
+.portfolio-card:nth-child(3n + 2) { animation-delay: .10s; }
+.portfolio-card:nth-child(3n) { animation-delay: .20s; }
+@media(prefers-reduced-motion:reduce) {
+  .portfolio-card { animation: none; }
+}
