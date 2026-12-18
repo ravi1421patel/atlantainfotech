@@ -1,6 +1,9 @@
 import type { MetadataRoute } from "next";
 import { services } from "@/lib/data";
 
+export const dynamic = "force-static";
+export const revalidate = false;
+
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ||
   (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : undefined);
