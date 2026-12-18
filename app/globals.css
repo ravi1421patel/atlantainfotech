@@ -135,3 +135,18 @@ button,a{-webkit-tap-highlight-color:transparent}
 .project-sidebar{position:sticky;top:105px;display:flex;flex-direction:column;gap:17px}.project-facts,.project-team{border:1px solid var(--line);border-radius:12px;padding:23px;background:#fff}.project-facts>div{padding:14px 0;border-bottom:1px solid var(--line)}.project-facts>div:last-child{border:0;padding-bottom:0}.project-facts small{display:block;color:#8491a4;font-size:10px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:5px}.project-facts strong{display:block;color:#24354d;font-size:13px;line-height:1.6}.project-team h3{font-size:18px;margin:9px 0 16px;letter-spacing:-.02em}.team-row,.team-total{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:12px;color:#526178}.team-row strong,.team-total strong{color:#183d70;font-size:14px}.team-total{font-weight:800;color:#17243a;border:0;padding-bottom:0}.project-team>p{font-size:10px;color:#8a96a8;line-height:1.6;margin:15px 0 0}.project-contact{width:100%}.project-next{display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line);padding-top:25px;margin-top:65px;font-size:13px;font-weight:750;color:var(--blue)}
 @media(max-width:900px){.portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-detail-layout{grid-template-columns:minmax(0,1fr) 290px;gap:30px}.project-detail-image{height:330px}}
 @media(max-width:700px){.portfolio-intro{align-items:flex-start;flex-direction:column;gap:12px}.portfolio-grid{grid-template-columns:1fr}.portfolio-card-body>p{min-height:0}.portfolio-thumb{height:220px}.portfolio-stats{gap:25px}.project-detail-layout{grid-template-columns:1fr}.project-sidebar{position:static;grid-row:1}.project-detail-image{height:250px;margin-bottom:35px}.project-story h2{font-size:22px;margin-top:30px}.project-next{flex-direction:column}.project-detail-hero{padding:40px 0 50px}}
+
+/* Atlanta Infotech identity */
+.brand{gap:10px;text-decoration:none;}
+.brand-mark{width:46px;height:46px;display:grid;place-items:center;padding:5px;border-radius:12px;background:linear-gradient(140deg,#2789f4,#6555d9);color:#fff;box-shadow:0 7px 18px #2878f033;flex:0 0 auto;}
+.brand-mark svg{width:100%;height:100%;display:block;}
+.brand-copy{display:block;}
+.brand-name{display:block;font-weight:850;letter-spacing:.015em;line-height:1.15;font-size:15px;}
+.brand small{display:block;font-size:8px;letter-spacing:.16em;color:#8793a5;margin-top:5px;font-weight:700;}
+.footer .brand{color:#fff;}
+.footer .brand small{color:#9aabc2;}
+.footer-brand>p{max-width:300px;}
+.footer-bottom{align-items:center;}
+.footer-legal{display:flex;gap:18px;}
+.footer-bottom .footer-legal a{display:inline-block;margin:0;}
+@media(max-width:560px){.brand-mark{width:42px;height:42px;padding:5px;}.brand-name{font-size:13px;}.brand small{font-size:7px;letter-spacing:.12em;}}
