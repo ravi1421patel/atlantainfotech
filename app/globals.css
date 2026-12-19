@@ -386,10 +386,16 @@ button,a{-webkit-tap-highlight-color:transparent}
 .technology-tags span{display:inline-flex;align-items:center;padding:7px 11px;border:1px solid #e1e8f2;border-radius:7px;background:#f8faff;color:#435570;font-size:11px;font-weight:700}
 .technology-note{text-align:center;color:var(--muted);font-size:12px;margin:22px 0 0}
 .portfolio-showcase{background:#f5f8fc}
-.portfolio-preview-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.portfolio-preview-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .portfolio-preview-card{border:1px solid var(--line);border-radius:13px;background:#fff;overflow:hidden;transition:transform .22s,box-shadow .22s}
 .portfolio-preview-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
-.portfolio-preview-image{height:170px;overflow:hidden;background:#102b50}
+.portfolio-preview-image{height:300px;overflow:hidden;background:radial-gradient(ellipse at center,#fff 0%,#eef3fa 68%,#e3eaf4 100%)}
+.portfolio-preview-device{display:flex;align-items:center;justify-content:center;padding:12px 10px 0}
+.portfolio-preview-device .device-mockup{height:285px;max-width:600px}
+.portfolio-preview-device .device-laptop{left:16%;right:16%;height:238px}
+.portfolio-preview-device .device-laptop-screen{height:218px}
+.portfolio-preview-device .device-phone{height:190px}
+.portfolio-preview-device .device-tablet{height:150px}
 .portfolio-preview-image img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
 .portfolio-preview-card:hover .portfolio-preview-image img{transform:scale(1.05)}
 .portfolio-preview-content{padding:19px}
@@ -442,7 +448,7 @@ button,a{-webkit-tap-highlight-color:transparent}
 .contact-form input:disabled,.contact-form select:disabled,.contact-form textarea:disabled{opacity:.7;cursor:wait}
 @media(max-width:1100px){.portfolio-preview-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.technology-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.process-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.process-card:after{display:none}}
 @media(max-width:820px){.hero-carousel{height:auto;min-height:600px}.hero-carousel-content{padding-block:85px 140px}.hero-carousel-controls{left:21px;bottom:28px}.why-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.expertise-layout,.faq-layout,.contact-home-grid{grid-template-columns:1fr;gap:32px}.process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.hero-carousel{min-height:590px}.hero-carousel-overlay{background:linear-gradient(90deg,rgba(5,18,38,.91),rgba(7,26,52,.72)),linear-gradient(0deg,rgba(5,18,38,.45),transparent 55%)}.hero-carousel-content{padding-block:68px 145px}.hero-carousel h1{font-size:clamp(36px,9vw,48px);margin:16px 0}.hero-carousel p{font-size:14px}.hero-carousel-controls{left:18px;bottom:23px;gap:10px}.hero-arrow{width:36px;height:36px}.hero-pause{font-size:10px}.service-photo-card{min-height:230px;padding:21px}.why-grid,.technology-grid,.portfolio-preview-grid,.process-grid{grid-template-columns:1fr}.portfolio-preview-image{height:190px}.portfolio-preview-content>p{min-height:0}.process-card{min-height:0}.faq-list summary{font-size:13px}.contact-home-grid{gap:26px}.contact-home-form .contact-form{padding:20px}.developer-intro{margin-bottom:38px!important}}
+@media(max-width:560px){.hero-carousel{min-height:590px}.hero-carousel-overlay{background:linear-gradient(90deg,rgba(5,18,38,.91),rgba(7,26,52,.72)),linear-gradient(0deg,rgba(5,18,38,.45),transparent 55%)}.hero-carousel-content{padding-block:68px 145px}.hero-carousel h1{font-size:clamp(36px,9vw,48px);margin:16px 0}.hero-carousel p{font-size:14px}.hero-carousel-controls{left:18px;bottom:23px;gap:10px}.hero-arrow{width:36px;height:36px}.hero-pause{font-size:10px}.service-photo-card{min-height:230px;padding:21px}.why-grid,.technology-grid,.portfolio-preview-grid,.process-grid{grid-template-columns:1fr}.portfolio-preview-image{height:245px}.portfolio-preview-device .device-mockup{height:235px}.portfolio-preview-device .device-laptop{height:190px}.portfolio-preview-device .device-laptop-screen{height:170px}.portfolio-preview-device .device-phone{height:145px}.portfolio-preview-device .device-tablet{height:125px}.portfolio-preview-content>p{min-height:0}.process-card{min-height:0}.faq-list summary{font-size:13px}.contact-home-grid{gap:26px}.contact-home-form .contact-form{padding:20px}.developer-intro{margin-bottom:38px!important}}
 @media(prefers-reduced-motion:reduce){.hero-carousel-image,.hero-carousel-copy{animation:none}.hero-arrow,.hero-indicator,.hero-pause,.service-photo-card,.portfolio-preview-card,.industry-card{transition:none}}
 
 
