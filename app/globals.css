@@ -258,3 +258,13 @@ button,a{-webkit-tap-highlight-color:transparent}
 .services-showcase .service-card small{color:rgba(255,255,255,.75)}
 .services-showcase .service-card h3,.services-showcase .service-card p{color:#fff}
 @media(max-width:560px){.service-card{min-height:220px}.service-card .service-icon{top:18px;left:18px}}
+
+
+/* Explicit image layer for service cards: independent of background-image support */
+.services-showcase .service-card{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;background:#102b50!important;color:#fff}
+.services-showcase .service-card-image{position:absolute;inset:0;z-index:-2;width:100%;height:100%;max-width:none;object-fit:cover;opacity:.42;filter:saturate(.9);transition:transform .45s ease,opacity .3s ease}
+.services-showcase .service-card-overlay{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(5,17,36,.20) 0%,rgba(5,17,36,.42) 42%,rgba(5,17,36,.88) 100%);pointer-events:none}
+.services-showcase .service-card:hover .service-card-image{transform:scale(1.06);opacity:.55}
+.services-showcase .service-card .service-icon,.services-showcase .service-card small,.services-showcase .service-card h3,.services-showcase .service-card p{position:relative;z-index:1}
+.services-showcase .service-card h3,.services-showcase .service-card p{color:#fff}
+.services-showcase .service-card p{color:rgba(255,255,255,.92)}
