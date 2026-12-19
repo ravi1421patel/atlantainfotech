@@ -1,37 +1,37 @@
 import * as simpleIcons from "simple-icons";
 import type { SimpleIcon } from "simple-icons";
 
-type Technology = { name: string; icon: string };
+type Technology = { name: string; icon?: string; devicon?: string; src?: string };
 type TechnologyGroup = { category: string; items: Technology[] };
 const iconLibrary = simpleIcons as unknown as Record<string, SimpleIcon | undefined>;
-const tech = (name: string, icon: string): Technology => ({ name, icon });
+const tech = (name: string, icon?: string, devicon?: string, src?: string): Technology => ({ name, icon, devicon, src });
 
 const groups: TechnologyGroup[] = [
   { category: "Frontend", items: [
-    tech("HTML5", "siHtml5"), tech("CSS3", "siCss3"), tech("JavaScript", "siJavascript"),
+    tech("HTML5", "siHtml5"), tech("CSS3", "siCss"), tech("JavaScript", "siJavascript"),
     tech("TypeScript", "siTypescript"), tech("React", "siReact"), tech("Angular", "siAngular"),
-    tech("Vue.js", "siVuedotjs"), tech("Nuxt", "siNuxtdotjs"), tech("Next.js", "siNextdotjs"),
+    tech("Vue.js", "siVuedotjs"), tech("Nuxt", "siNuxt"), tech("Next.js", "siNextdotjs"),
     tech("Bootstrap", "siBootstrap"), tech("Tailwind CSS", "siTailwindcss"), tech("jQuery", "siJquery")
   ]},
   { category: "Backend", items: [
     tech("PHP", "siPhp"), tech("Laravel", "siLaravel"), tech("CodeIgniter", "siCodeigniter"),
     tech("Node.js", "siNodedotjs"), tech("Express.js", "siExpress"), tech("NestJS", "siNestjs"),
     tech("Python", "siPython"), tech("Django", "siDjango"), tech("Flask", "siFlask"),
-    tech("FastAPI", "siFastapi"), tech("Java", "siJava"), tech("Spring Boot", "siSpringboot"),
+    tech("FastAPI", "siFastapi"), tech("Java", undefined, "devicon-java-plain colored"), tech("Spring Boot", "siSpringboot"),
     tech(".NET", "siDotnet"), tech("REST APIs", "siOpenapiinitiative"), tech("GraphQL", "siGraphql"),
     tech("Cloudflare Workers", "siCloudflare")
   ]},
   { category: "CMS & E-commerce", items: [
     tech("WordPress", "siWordpress"), tech("Joomla", "siJoomla"), tech("Shopify", "siShopify"),
-    tech("Magento", "siMagento"), tech("WooCommerce", "siWoocommerce"), tech("Drupal", "siDrupal")
+    tech("Magento", undefined, "devicon-magento-original colored"), tech("WooCommerce", "siWoocommerce"), tech("Drupal", "siDrupal")
   ]},
   { category: "Databases", items: [
     tech("MySQL", "siMysql"), tech("PostgreSQL", "siPostgresql"), tech("MongoDB", "siMongodb"),
-    tech("SQLite", "siSqlite"), tech("Redis", "siRedis"), tech("Microsoft SQL Server", "siMicrosoftsqlserver"),
+    tech("SQLite", "siSqlite"), tech("Redis", "siRedis"), tech("Microsoft SQL Server", undefined, "devicon-microsoftsqlserver-plain colored"),
     tech("Firebase", "siFirebase"), tech("Cloudflare D1", "siCloudflare"), tech("MariaDB", "siMariadb")
   ]},
   { category: "Cloud & DevOps", items: [
-    tech("AWS", "siAmazonaws"), tech("Microsoft Azure", "siMicrosoftazure"), tech("Google Cloud", "siGooglecloud"),
+    tech("AWS", undefined, "devicon-amazonwebservices-plain-wordmark colored"), tech("Microsoft Azure", undefined, "devicon-azure-plain colored"), tech("Google Cloud", "siGooglecloud"),
     tech("Cloudflare", "siCloudflare"), tech("Docker", "siDocker"), tech("Kubernetes", "siKubernetes"),
     tech("Git", "siGit"), tech("GitHub", "siGithub"), tech("Jenkins", "siJenkins"),
     tech("Vercel", "siVercel"), tech("GitHub Actions", "siGithubactions"), tech("GitLab CI/CD", "siGitlab"),
@@ -49,7 +49,7 @@ const groups: TechnologyGroup[] = [
   { category: "Testing & Quality", items: [
     tech("Playwright", "siPlaywright"), tech("Cypress", "siCypress"), tech("Selenium", "siSelenium"),
     tech("Jest", "siJest"), tech("Vitest", "siVitest"), tech("JUnit", "siJunit5"),
-    tech("Appium", "siAppium"), tech("Postman", "siPostman"), tech("REST Assured", "siRestassured")
+    tech("Appium", "siAppium"), tech("Postman", "siPostman"), tech("REST Assured", undefined, undefined, "https://raw.githubusercontent.com/rest-assured/rest-assured/master/rest-assured-logo-green.png")
   ]}
 ];
 
@@ -68,14 +68,20 @@ export default function TechnologyStack() {
               <h3>{group.category}</h3>
               <ul className="technology-logo-grid" aria-label={group.category + " technologies"}>
                 {group.items.map((item) => {
-                  const icon = iconLibrary[item.icon];
-                  if (!icon) return null;
+                  const icon = item.icon ? iconLibrary[item.icon] : undefined;
+                  if (!icon && !item.devicon && !item.src) return null;
                   return (
                     <li className="technology-logo-item" key={item.name}>
                       <span className="technology-logo" role="img" aria-label={item.name} title={item.name} data-tooltip={item.name} tabIndex={0}>
-                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                          <path d={icon.path} fill="currentColor" />
-                        </svg>
+                        {icon ? (
+                          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <path d={icon.path} fill="currentColor" />
+                          </svg>
+                        ) : item.devicon ? (
+                          <i className={item.devicon} aria-hidden="true" />
+                        ) : (
+                          <img src={item.src} alt="" aria-hidden="true" loading="lazy" />
+                        )}
                       </span>
                     </li>
                   );
