@@ -26,8 +26,9 @@ export default function Footer() {
         <div>
           <h4>Let’s talk</h4>
           <p>Have an idea or challenge to solve?</p>
-          <Link href="/contact">Start a conversation ↗</Link>
-          <p className="demo-note">Email and WhatsApp details to be configured before launch.</p>
+          <a href="mailto:ravi1421patel@gmail.com">ravi1421patel@gmail.com</a>
+          <a href="https://wa.me/917405479504" target="_blank" rel="noreferrer">WhatsApp: +91 7405479504</a>
+          <Link href="/contact">Contact us ↗</Link>
         </div>
       </div>
       <div className="container footer-bottom">
