@@ -3,7 +3,7 @@ import type { SimpleIcon } from "simple-icons";
 
 type Technology = { name: string; icon?: string; devicon?: string; src?: string };
 type TechnologyGroup = { category: string; items: Technology[] };
-const iconLibrary: Record<string, SimpleIcon> = { ${names.join(", ")} };
+const iconLibrary: Record<string, SimpleIcon> = { siHtml5, siCss, siJavascript, siTypescript, siReact, siAngular, siVuedotjs, siNuxt, siNextdotjs, siBootstrap, siTailwindcss, siJquery, siPhp, siLaravel, siCodeigniter, siNodedotjs, siExpress, siNestjs, siPython, siDjango, siFlask, siFastapi, siSpringboot, siDotnet, siOpenapiinitiative, siGraphql, siCloudflare, siWordpress, siJoomla, siShopify, siWoocommerce, siDrupal, siMysql, siPostgresql, siMongodb, siSqlite, siRedis, siFirebase, siMariadb, siGooglecloud, siDocker, siKubernetes, siGit, siGithub, siJenkins, siVercel, siGithubactions, siGitlab, siNginx, siLinux, siWebpack, siGulp, siVite, siBabel, siNpm, siYarn, siBun, siKotlin, siAndroid, siJetpackcompose, siFlutter, siDart, siSwift, siCypress, siSelenium, siJest, siVitest, siJunit5, siAppium, siPostman };
 const tech = (name: string, icon?: string, devicon?: string, src?: string): Technology => ({ name, icon, devicon, src });
 
 const groups: TechnologyGroup[] = [
