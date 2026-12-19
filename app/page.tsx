@@ -4,14 +4,14 @@ import TestimonialSlider from "@/components/testimonial-slider";
 import { services, industries, projects } from "@/lib/data";
 
 const serviceImages = [
-  "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=85",
-  "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9?auto=format&fit=crop&w=1000&q=85",
-  "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=85",
-  "https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1000&q=85",
-  "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=85",
-  "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=85",
-  "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=85",
-  "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85",
+  "/atlantainfotech/images/services/web-development.svg",
+  "/atlantainfotech/images/services/android-development.svg",
+  "/atlantainfotech/images/services/custom-software.svg",
+  "/atlantainfotech/images/services/ui-ux-design.svg",
+  "/atlantainfotech/images/services/backend-api.svg",
+  "/atlantainfotech/images/services/qa-testing.svg",
+  "/atlantainfotech/images/services/cloud-deployment.svg",
+  "/atlantainfotech/images/services/dedicated-developers.svg",
 ];
 
 const projectImages = [
