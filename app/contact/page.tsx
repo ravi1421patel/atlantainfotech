@@ -23,11 +23,11 @@ export default function Contact() {
             <p className="muted">Reach out directly by email or WhatsApp. We look forward to hearing from you.</p>
             <div className="contact-detail">
               ✉ <strong>Email</strong>
-              <a href="mailto:ravi1421patel@gmail.com?subject=Project%20Enquiry%20-%20Atlanta%20Infotech&body=Hello%20Atlanta%20Infotech%2C%0A%0AI%20would%20like%20to%20discuss%20a%20project%20with%20your%20team.%20Please%20get%20back%20to%20me.%0A%0AThank%20you.">ravi1421patel@gmail.com</a>
+              <a href="mailto:ravi1421patel@gmail.com?subject=Project%20Enquiry%20-%20Atlanta%20Infotech&body=Hello%20Atlanta%20Infotech%2C%0A%0AI%20would%20like%20to%20discuss%20a%20project%20with%20your%20team.%20Please%20get%20back%20to%20me.%0A%0AThank%20you.">Click here to email us</a>
             </div>
             <div className="contact-detail">
               ◉ <strong>WhatsApp</strong>
-              <a href="https://wa.me/917405479504?text=Hello%20Atlanta%20Infotech%2C%0A%0AI%20would%20like%20to%20discuss%20a%20project%20with%20your%20team.%20Please%20share%20the%20next%20steps." target="_blank" rel="noreferrer">+91 7405479504</a>
+              <a href="https://wa.me/917405479504?text=Hello%20Atlanta%20Infotech%2C%0A%0AI%20would%20like%20to%20discuss%20a%20project%20with%20your%20team.%20Please%20share%20the%20next%20steps." target="_blank" rel="noreferrer">Click here to WhatsApp message</a>
             </div>
           </div>
           <form className="contact-form">
