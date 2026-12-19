@@ -15,7 +15,7 @@ const whyChoose=[
 ["Practical technology choices","We select tools and platforms according to project context rather than adding complexity without a reason."]
 ];
 const technologies=[
-{category:"Frontend",items:["HTML5","CSS3","JavaScript","TypeScript","React","Next.js","Vue.js","Tailwind CSS","Bootstrap"]},
+{category:"Frontend",items:["HTML5","CSS3","JavaScript","TypeScript","React","Next.js","Angular","Vue.js","Tailwind CSS","Bootstrap","Webpack","Gulp"]},
 {category:"Backend",items:["Node.js","Express.js","PHP","Laravel","Python","Django","REST APIs","GraphQL","Cloudflare Workers"]},
 {category:"Mobile development",items:["Kotlin","Java","Android SDK","Jetpack Compose","Flutter","Dart","React Native","Swift","Firebase Cloud Messaging"]},
 {category:"Databases",items:["MySQL","PostgreSQL","SQLite","Cloudflare D1","MongoDB","Redis","MariaDB","Microsoft SQL Server","Firebase Firestore"]},
