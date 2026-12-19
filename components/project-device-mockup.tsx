@@ -123,7 +123,7 @@ export default function ProjectDeviceMockup({title,category,variant,stack}:Props
   <div className="device-laptop"><div className="device-laptop-screen mock-laptop-screen">
    <div className="device-browser"><span/><span/><span/><small>{screen.brand.toLowerCase().replaceAll(" ","")}.app</small></div>
    <div className="mock-desktop">
-    <aside className="mock-sidebar"><b>{screen.brand}</b>{screen.nav.map((item,i)=><span className={i===0?"active":""} key={item}>{item}</span>}<small>WORKSPACE</small></aside>
+    <aside className="mock-sidebar"><b>{screen.brand}</b>{screen.nav.map((item,i)=><span className={i===0?"active":""} key={item}>{item}</span>)}<small>WORKSPACE</small></aside>
     <div className="mock-main">
      <div className="mock-topbar"><div><small>{screen.eyebrow}</small><b>{screen.heading}</b></div><button>{screen.action}</button></div>
      <div className="mock-stats">{screen.stats.map(([value,label])=><div key={label}><small>{label}</small><b>{value}</b><i/></div>)}</div>
