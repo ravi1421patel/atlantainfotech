@@ -98,6 +98,26 @@ function getScreen(title: string, category: string): ScreenConfig {
     tabletTitle:"Your day",tabletItems:[["09:30","Design review"],["11:00","Team stand-up"],["14:00","Project planning"]],
     mobileTitle:"Today's priorities",mobileSub:"4 tasks · 2 completed",mobileAction:"View my tasks",accent:"#7564c9"
   };
+  if (/android|mobile app|rewards app/.test(value)) return {
+    kind:"android",brand:"DAILY EARN",nav:["Discover","Learn","Play","Rewards"],eyebrow:"PLAY · LEARN · GROW",heading:"Make every day a little more rewarding.",subheading:"A friendly mobile experience for daily activities, learning and rewards.",action:"Explore activities",
+    stats:[["Daily","Activities"],["5 min","Quick lessons"],["Your pace","Progress"]],desktopTitle:"Explore activities",desktopItems:[["Daily quiz","5 questions · General knowledge","READY"],["Quick challenge","A short daily activity","NEW"],["Reward history","Your earned points","VIEW"]],
+    tabletTitle:"Choose an activity",tabletItems:[["Daily quiz","Test your knowledge"],["Quick games","Play a short round"],["Rewards","See your progress"]],mobileTitle:"Your daily challenge",mobileSub:"A quick activity to get started.",mobileAction:"Start challenge",accent:"#e6a62f"
+  };
+  if (/web development|corporate website|business website|website/.test(value)) return {
+    kind:"web",brand:"ATLANTA INFOTECH",nav:["Home","Services","About","Contact"],eyebrow:"DIGITAL EXPERIENCES THAT WORK",heading:"Build your next great website.",subheading:"Responsive, accessible and search-friendly websites shaped around your business.",action:"Explore services",
+    stats:[["Responsive","Every screen"],["Fast","Performance minded"],["Clear","User journeys"]],desktopTitle:"Explore our services",desktopItems:[["Web development","Websites and web applications","EXPLORE"],["E-commerce","Shopping experiences","EXPLORE"],["UI/UX design","Thoughtful product interfaces","EXPLORE"]],
+    tabletTitle:"Services at a glance",tabletItems:[["Web development","Modern websites"],["E-commerce","Online stores"],["UI/UX design","Product experiences"]],mobileTitle:"A better web experience",mobileSub:"Clear design. Useful functionality. Responsive by default.",mobileAction:"View services",accent:"#2878e8"
+  };
+  if (/crm|customer relationship|sales pipeline/.test(value)) return {
+    kind:"crm",brand:"CUSTOMERHUB",nav:["Leads","Contacts","Companies","Deals"],eyebrow:"CUSTOMER RELATIONSHIP MANAGEMENT",heading:"Every customer conversation, in context.",subheading:"Keep lead details, follow-ups and sales opportunities connected.",action:"Add a lead",
+    stats:[["New leads","Lead inbox"],["Follow-ups","Today's tasks"],["Opportunities","Sales pipeline"]],desktopTitle:"Sales pipeline",desktopItems:[["New enquiry","Website form · Today","NEW"],["Product discussion","Follow-up scheduled","FOLLOW-UP"],["Proposal review","Shared with prospect","IN REVIEW"]],
+    tabletTitle:"Customer workspace",tabletItems:[["Lead profile","Contact & source"],["Activity timeline","Calls and notes"],["Open opportunity","Next follow-up"]],mobileTitle:"Lead follow-up",mobileSub:"Review the conversation and next action.",mobileAction:"Open lead",accent:"#18a6b5"
+  };
+  if (/erp|enterprise resource|business management/.test(value)) return {
+    kind:"erp",brand:"BIZERP",nav:["Operations","Inventory","Purchasing","Finance"],eyebrow:"CONNECTED BUSINESS OPERATIONS",heading:"Bring everyday operations together.",subheading:"Coordinate inventory, purchasing, orders and finance in one connected workflow.",action:"View operations",
+    stats:[["Stock","Inventory"],["Orders","Purchasing"],["Invoices","Finance"]],desktopTitle:"Operations workflow",desktopItems:[["Purchase request","Awaiting approval","REVIEW"],["Stock transfer","Warehouse to branch","IN PROGRESS"],["Customer order","Ready for fulfilment","READY"]],
+    tabletTitle:"Business modules",tabletItems:[["Inventory","Stock and transfers"],["Purchasing","Requests and vendors"],["Finance","Invoices and payments"]],mobileTitle:"Operations update",mobileSub:"Review a pending task in your workflow.",mobileAction:"View task",accent:"#e49a35"
+  };
   return {
     kind:"business",brand:"ATLANTA WORKSPACE",nav:["Overview","Projects","Team","Reports"],eyebrow:"A BETTER WAY TO WORK",heading:"Everything connected. Work moving forward.",subheading:"A responsive digital workspace shaped around real business workflows.",action:"Explore workspace",
     stats:[["2,480","Active users"],["94.8%","Completion"],["128","New records"]],
@@ -122,16 +142,20 @@ export default function ProjectDeviceMockup({title,category,variant,stack}:Props
   </div></div>
   <div className="device-laptop"><div className="device-laptop-screen mock-laptop-screen">
    <div className="device-browser"><span/><span/><span/><small>{screen.brand.toLowerCase().replaceAll(" ","")}.app</small></div>
-   <div className="mock-desktop">
-    <aside className="mock-sidebar"><b>{screen.brand}</b>{screen.nav.map((item,i)=><span className={i===0?"active":""} key={item}>{item}</span>)}<small>WORKSPACE</small></aside>
+   <div className={"mock-desktop "+(["commerce","health","learning","android","web"].includes(screen.kind)?"mock-desktop-public":"")}>
+    {["commerce","health","learning","android","web"].includes(screen.kind) ? <div className="mock-public-page">
+      <header className="mock-public-nav"><b>{screen.brand}</b><nav>{screen.nav.slice(0,4).map(item=><span key={item}>{item}</span>)}</nav><button>{screen.action}</button></header>
+      <section className="mock-public-hero"><div><small>{screen.eyebrow}</small><h2>{screen.heading}</h2><p>{screen.subheading}</p><button>{screen.action} →</button></div><div className="mock-public-art"><span>{screen.kind==="commerce"?"NEW COLLECTION":screen.kind==="health"?"CARE, CONNECTED":screen.kind==="learning"?"LEARN SOMETHING NEW":screen.kind==="android"?"DAILY CHALLENGE":"YOUR DIGITAL PRESENCE"}</span><div className="mock-public-art-shapes"><i/><i/><i/></div></div></section>
+      <section className="mock-public-products"><div className="mock-public-section-title"><b>{screen.desktopTitle}</b><span>View all →</span></div><div className="mock-public-product-grid">{screen.desktopItems.map(([name,detail,status],i)=><article key={name}><div className="mock-public-product-art"><i/><i/></div><b>{name}</b><small>{detail}</small><em>{status}</em></article>)}</div></section>
+    </div> : <><aside className="mock-sidebar"><b>{screen.brand}</b>{screen.nav.map((item,i)=><span className={i===0?"active":""} key={item}>{item}</span>)}<small>{screen.kind==="crm"?"SALES WORKSPACE":screen.kind==="erp"?"OPERATIONS":"WORKSPACE"}</small></aside>
     <div className="mock-main">
      <div className="mock-topbar"><div><small>{screen.eyebrow}</small><b>{screen.heading}</b></div><button>{screen.action}</button></div>
      <div className="mock-stats">{screen.stats.map(([value,label])=><div key={label}><small>{label}</small><b>{value}</b><i/></div>)}</div>
      <div className="mock-content">
       <div className="mock-feature-panel"><small>{screen.desktopTitle}</small><div className="mock-feature-art"><i/><i/><i/></div><b>{screen.subheading}</b></div>
-      <div className="mock-activity"><b>Recent activity</b>{screen.desktopItems.map(([name,detail,status])=><div key={name}><span><b>{name}</b><small>{detail}</small></span><em>{status}</em></div>)}</div>
+      <div className="mock-activity"><b>{screen.kind==="crm"?"Recent customer activity":screen.kind==="erp"?"Workflow queue":"Recent activity"}</b>{screen.desktopItems.map(([name,detail,status])=><div key={name}><span><b>{name}</b><small>{detail}</small></span><em>{status}</em></div>)}</div>
      </div>
-    </div>
+    </div></>}
    </div>
   </div><div className="device-laptop-base"/></div>
   <div className="device-tablet"><div className="device-tablet-screen mock-tablet-screen">
