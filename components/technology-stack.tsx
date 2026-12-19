@@ -81,7 +81,7 @@ export default function TechnologyStack() {
                         ) : item.devicon ? (
                           <i className={item.devicon} aria-hidden="true" />
                         ) : (
-                          <img src={localImage(item.src)} alt="" aria-hidden="true" loading="lazy" />
+                          <img src={localImage(item.src ?? '')} alt="" aria-hidden="true" loading="lazy" />
                         )}
                       </span>
                     </li>
