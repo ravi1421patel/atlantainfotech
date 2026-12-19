@@ -15,12 +15,12 @@ const whyChoose=[
 ["Practical technology choices","We select tools and platforms according to project context rather than adding complexity without a reason."]
 ];
 const technologies=[
-{category:"Frontend",items:["Next.js","React","TypeScript","Tailwind CSS"]},
-{category:"Backend",items:["Node.js","REST APIs","Cloudflare Workers"]},
-{category:"Mobile development",items:["Kotlin","Jetpack Compose","Android"]},
-{category:"Databases",items:["Cloudflare D1","SQLite","MySQL","PostgreSQL"]},
-{category:"Cloud & DevOps",items:["Cloudflare","AWS","GitHub Actions"]},
-{category:"Testing & quality",items:["Functional QA","API testing","Responsive testing","Release validation"]}
+{category:"Frontend",items:["HTML5","CSS3","JavaScript","TypeScript","React","Next.js","Vue.js","Tailwind CSS","Bootstrap"]},
+{category:"Backend",items:["Node.js","Express.js","PHP","Laravel","Python","Django","REST APIs","GraphQL","Cloudflare Workers"]},
+{category:"Mobile development",items:["Kotlin","Java","Android SDK","Jetpack Compose","Flutter","Dart","React Native","Swift","Firebase Cloud Messaging"]},
+{category:"Databases",items:["MySQL","PostgreSQL","SQLite","Cloudflare D1","MongoDB","Redis","MariaDB","Microsoft SQL Server","Firebase Firestore"]},
+{category:"Cloud & DevOps",items:["Cloudflare","Amazon Web Services","Google Cloud","Vercel","Docker","GitHub Actions","GitLab CI/CD","Nginx","Linux"]},
+{category:"Testing & quality",items:["Playwright","Cypress","Selenium","Jest","Vitest","JUnit","Appium","Postman","REST Assured"]}
 ];
 const projects=[
 {title:"Business website experience",category:"Web development",description:"A responsive business website concept with clear navigation, service discovery and enquiry journeys.",image:"/images/services/web-development.svg",tags:["Next.js","React","TypeScript"]},
