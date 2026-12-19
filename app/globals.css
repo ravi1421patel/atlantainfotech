@@ -324,3 +324,13 @@ button,a{-webkit-tap-highlight-color:transparent}
   background:linear-gradient(0deg,rgba(5,17,36,.36),rgba(5,17,36,.29));
 }
 .services-showcase .service-card:hover .service-card-image{opacity:.82}
+
+
+/* Contact form submission feedback and loading state */
+.contact-submit:disabled{opacity:.78;cursor:wait;transform:none;box-shadow:none}
+.contact-spinner{width:16px;height:16px;border:2px solid rgba(255,255,255,.42);border-top-color:#fff;border-radius:50%;display:inline-block;animation:contactSpin .7s linear infinite}
+@keyframes contactSpin{to{transform:rotate(360deg)}}
+.contact-feedback{margin:16px 0 0;padding:13px 16px;border-radius:8px;font-size:13px;line-height:1.6;font-weight:650}
+.contact-feedback-success{color:#17633b;background:#eaf8ef;border:1px solid #bce8ca}
+.contact-feedback-error{color:#9b2929;background:#fff0f0;border:1px solid #f2c5c5}
+@media(prefers-reduced-motion:reduce){.contact-spinner{animation:none;border-top-color:#fff}}

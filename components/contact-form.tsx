@@ -11,13 +11,14 @@ export default function ContactForm() {
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    const form = event.currentTarget;
+
     if (!API_URL) {
       setState("error");
       setMessage("The contact service is not configured yet. Please try again later.");
       return;
     }
 
-    const form = event.currentTarget;
     const values = new FormData(form);
     const payload = {
       name: String(values.get("name") ?? "").trim(),
@@ -30,6 +31,7 @@ export default function ContactForm() {
 
     setState("sending");
     setMessage("");
+
     try {
       const response = await fetch(`${API_URL}/api/contact-leads`, {
         method: "POST",
@@ -37,9 +39,11 @@ export default function ContactForm() {
         body: JSON.stringify(payload),
       });
       const result = await response.json().catch(() => ({}));
-      if (!response.ok) {
+
+      if (!response.ok || result.ok !== true) {
         throw new Error(result.error || "We could not submit your enquiry. Please try again.");
       }
+
       form.reset();
       setState("success");
       setMessage("Thank you. Your enquiry has been submitted successfully.");
@@ -50,32 +54,37 @@ export default function ContactForm() {
   }
 
   return (
-    <form className="contact-form" onSubmit={handleSubmit}>
-      <div className="form-row">
-        <label>Your name<input name="name" required maxLength={120} placeholder="Full name" /></label>
-        <label>Work email<input name="work_email" required type="email" maxLength={254} placeholder="you@company.com" /></label>
-      </div>
-      <div className="form-row">
-        <label>Phone / WhatsApp<input name="phone" maxLength={40} placeholder="Country code + number" /></label>
-        <label>Company<input name="company" maxLength={160} placeholder="Company name (optional)" /></label>
-      </div>
-      <label>What do you need help with?
-        <select name="service" defaultValue="" required>
-          <option value="" disabled>Select a service</option>
-          <option>Web development</option>
-          <option>Android app development</option>
-          <option>Custom software</option>
-          <option>Dedicated developers</option>
-          <option>Other</option>
-        </select>
-      </label>
-      <label>Project details<textarea name="project_description" rows={5} maxLength={5000} placeholder="Tell us about your goals, timeline and requirements..." /></label>
-      <p className="demo-note" role="status" aria-live="polite">
-        {message || "Your enquiry will be stored securely for the Atlanta Infotech team."}
-      </p>
-      <button className="button button-dark" type="submit" disabled={state === "sending"}>
-        {state === "sending" ? "Submitting..." : state === "success" ? "Submit another enquiry" : "Submit enquiry"}
-      </button>
-    </form>
+    <>
+      <form className="contact-form" onSubmit={handleSubmit} aria-busy={state === "sending"}>
+        <div className="form-row">
+          <label>Your name<input name="name" required maxLength={120} placeholder="Full name" disabled={state === "sending"} /></label>
+          <label>Work email<input name="work_email" required type="email" maxLength={254} placeholder="you@company.com" disabled={state === "sending"} /></label>
+        </div>
+        <div className="form-row">
+          <label>Phone / WhatsApp<input name="phone" maxLength={40} placeholder="Country code + number" disabled={state === "sending"} /></label>
+          <label>Company<input name="company" maxLength={160} placeholder="Company name (optional)" disabled={state === "sending"} /></label>
+        </div>
+        <label>What do you need help with?
+          <select name="service" defaultValue="" required disabled={state === "sending"}>
+            <option value="" disabled>Select a service</option>
+            <option>Web development</option>
+            <option>Android app development</option>
+            <option>Custom software</option>
+            <option>Dedicated developers</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label>Project details<textarea name="project_description" rows={5} maxLength={5000} placeholder="Tell us about your goals, timeline and requirements..." disabled={state === "sending"} /></label>
+        <button className="button button-dark contact-submit" type="submit" disabled={state === "sending"}>
+          {state === "sending" && <span className="contact-spinner" aria-hidden="true" />}
+          {state === "sending" ? "Submitting..." : "Submit enquiry"}
+        </button>
+      </form>
+      {message && (
+        <p className={`contact-feedback contact-feedback-${state}`} role="status" aria-live="polite">
+          {message}
+        </p>
+      )}
+    </>
   );
 }
