@@ -47,9 +47,9 @@ const groups: TechnologyGroup[] = [
     tech("Swift", "siSwift"), tech("Firebase Cloud Messaging", "siFirebase")
   ]},
   { category: "Testing & Quality", items: [
-    tech("Playwright", "siPlaywright"), tech("Cypress", "siCypress"), tech("Selenium", "siSelenium"),
+    tech("Playwright", undefined, undefined, "/images/technologies/playwright.svg"), tech("Cypress", "siCypress"), tech("Selenium", "siSelenium"),
     tech("Jest", "siJest"), tech("Vitest", "siVitest"), tech("JUnit", "siJunit5"),
-    tech("Appium", "siAppium"), tech("Postman", "siPostman"), tech("REST Assured", undefined, undefined, "https://raw.githubusercontent.com/rest-assured/rest-assured/master/rest-assured-logo-green.png")
+    tech("Appium", "siAppium"), tech("Postman", "siPostman"), tech("REST Assured", undefined, undefined, "/images/technologies/rest-assured.svg")
   ]}
 ];
 
