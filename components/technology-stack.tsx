@@ -1,5 +1,6 @@
 import { siHtml5, siCss, siJavascript, siTypescript, siReact, siAngular, siVuedotjs, siNuxt, siNextdotjs, siBootstrap, siTailwindcss, siJquery, siPhp, siLaravel, siCodeigniter, siNodedotjs, siExpress, siNestjs, siPython, siDjango, siFlask, siFastapi, siSpringboot, siDotnet, siOpenapiinitiative, siGraphql, siCloudflare, siWordpress, siJoomla, siShopify, siWoocommerce, siDrupal, siMysql, siPostgresql, siMongodb, siSqlite, siRedis, siFirebase, siMariadb, siGooglecloud, siDocker, siKubernetes, siGit, siGithub, siJenkins, siVercel, siGithubactions, siGitlab, siNginx, siLinux, siWebpack, siGulp, siVite, siBabel, siNpm, siYarn, siBun, siKotlin, siAndroid, siJetpackcompose, siFlutter, siDart, siSwift, siCypress, siSelenium, siJest, siVitest, siJunit5, siAppium, siPostman } from "simple-icons";
 import type { SimpleIcon } from "simple-icons";
+import { localImage } from "@/lib/assets";
 
 type Technology = { name: string; icon?: string; devicon?: string; src?: string };
 type TechnologyGroup = { category: string; items: Technology[] };
@@ -80,7 +81,7 @@ export default function TechnologyStack() {
                         ) : item.devicon ? (
                           <i className={item.devicon} aria-hidden="true" />
                         ) : (
-                          <img src={item.src} alt="" aria-hidden="true" loading="lazy" />
+                          <img src={localImage(item.src)} alt="" aria-hidden="true" loading="lazy" />
                         )}
                       </span>
                     </li>
