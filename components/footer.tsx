@@ -26,8 +26,8 @@ export default function Footer() {
         <div>
           <h4>Let’s talk</h4>
           <p>Have an idea or challenge to solve?</p>
-          <a href="mailto:ravi1421patel@gmail.com">ravi1421patel@gmail.com</a>
-          <a href="https://wa.me/917405479504" target="_blank" rel="noreferrer">WhatsApp: +91 7405479504</a>
+          <a href="mailto:ravi1421patel@gmail.com?subject=Project%20Enquiry%20-%20Atlanta%20Infotech&body=Hello%20Atlanta%20Infotech%2C%0A%0AI%20would%20like%20to%20discuss%20a%20project%20with%20your%20team.%20Please%20get%20back%20to%20me.%0A%0AThank%20you.">ravi1421patel@gmail.com</a>
+          <a href="https://wa.me/917405479504?text=Hello%20Atlanta%20Infotech%2C%0A%0AI%20would%20like%20to%20discuss%20a%20project%20with%20your%20team.%20Please%20share%20the%20next%20steps." target="_blank" rel="noreferrer">WhatsApp: +91 7405479504</a>
           <Link href="/contact">Contact us ↗</Link>
         </div>
       </div>
