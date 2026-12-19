@@ -20,7 +20,7 @@ const groups: TechnologyGroup[] = [
     tech("Python", "siPython"), tech("Django", "siDjango"), tech("Flask", "siFlask"),
     tech("FastAPI", "siFastapi"), tech("Java", undefined, "devicon-java-plain colored"), tech("Spring Boot", "siSpringboot"),
     tech(".NET", "siDotnet"), tech("REST APIs", "siOpenapiinitiative"), tech("GraphQL", "siGraphql"),
-    tech("Cloudflare Workers", "siCloudflare")
+    
   ]},
   { category: "CMS & E-commerce", items: [
     tech("WordPress", "siWordpress"), tech("Joomla", "siJoomla"), tech("Shopify", "siShopify"),
@@ -29,11 +29,11 @@ const groups: TechnologyGroup[] = [
   { category: "Databases", items: [
     tech("MySQL", "siMysql"), tech("PostgreSQL", "siPostgresql"), tech("MongoDB", "siMongodb"),
     tech("SQLite", "siSqlite"), tech("Redis", "siRedis"), tech("Microsoft SQL Server", undefined, "devicon-microsoftsqlserver-plain colored"),
-    tech("Firebase", "siFirebase"), tech("Firebase Firestore", "siFirebase"), tech("Cloudflare D1", "siCloudflare"), tech("MariaDB", "siMariadb")
+    tech("Firebase (Firestore & Cloud Messaging)", "siFirebase"), tech("MariaDB", "siMariadb")
   ]},
   { category: "Cloud & DevOps", items: [
     tech("AWS", undefined, "devicon-amazonwebservices-plain-wordmark colored"), tech("Microsoft Azure", undefined, "devicon-azure-plain colored"), tech("Google Cloud", "siGooglecloud"),
-    tech("Cloudflare", "siCloudflare"), tech("Docker", "siDocker"), tech("Kubernetes", "siKubernetes"),
+    tech("Cloudflare (Workers & D1)", "siCloudflare"), tech("Docker", "siDocker"), tech("Kubernetes", "siKubernetes"),
     tech("Git", "siGit"), tech("GitHub", "siGithub"), tech("Jenkins", "siJenkins"),
     tech("Vercel", "siVercel"), tech("GitHub Actions", "siGithubactions"), tech("GitLab CI/CD", "siGitlab"),
     tech("Nginx", "siNginx"), tech("Linux", "siLinux")
@@ -44,8 +44,8 @@ const groups: TechnologyGroup[] = [
   ]},
   { category: "Mobile Development", items: [
     tech("Kotlin", "siKotlin"), tech("Android SDK", "siAndroid"), tech("Jetpack Compose", "siJetpackcompose"),
-    tech("Flutter", "siFlutter"), tech("Dart", "siDart"), tech("React Native", "siReact"),
-    tech("Swift", "siSwift"), tech("Firebase Cloud Messaging", "siFirebase")
+    tech("Flutter", "siFlutter"), tech("Dart", "siDart"),
+    tech("Swift", "siSwift")
   ]},
   { category: "Testing & Quality", items: [
     tech("Playwright", undefined, undefined, "/images/technologies/playwright.svg"), tech("Cypress", "siCypress"), tech("Selenium", "siSelenium"),
@@ -76,7 +76,7 @@ export default function TechnologyStack() {
                       <span className="technology-logo" role="img" aria-label={item.name} title={item.name} data-tooltip={item.name} tabIndex={0}>
                         {icon ? (
                           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                            <path d={icon.path} fill="currentColor" />
+                            <path d={icon.path} fill={`#${icon.hex}`} />
                           </svg>
                         ) : item.devicon ? (
                           <i className={item.devicon} aria-hidden="true" />
