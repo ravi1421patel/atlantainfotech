@@ -7,7 +7,6 @@ export const metadata:Metadata={
 metadataBase:siteUrl?new URL(siteUrl):undefined,
 title:{default:"Atlanta Infotech | Technology. Innovation. Growth.",template:"%s | Atlanta Infotech"},
 description:"Atlanta Infotech partners with businesses to design, build and support web platforms, Android applications and custom software.",
-alternates:siteUrl?{canonical:siteUrl}:undefined,
 openGraph:{type:"website",siteName:"Atlanta Infotech",title:"Atlanta Infotech | Technology. Innovation. Growth.",description:"Technology partner for web platforms, Android applications and custom software.",...(siteUrl?{url:siteUrl}:{})},
 robots:{index:true,follow:true}
 };
