@@ -1,9 +1,9 @@
-import * as simpleIcons from "simple-icons";
+import { siHtml5, siCss, siJavascript, siTypescript, siReact, siAngular, siVuedotjs, siNuxt, siNextdotjs, siBootstrap, siTailwindcss, siJquery, siPhp, siLaravel, siCodeigniter, siNodedotjs, siExpress, siNestjs, siPython, siDjango, siFlask, siFastapi, siSpringboot, siDotnet, siOpenapiinitiative, siGraphql, siCloudflare, siWordpress, siJoomla, siShopify, siWoocommerce, siDrupal, siMysql, siPostgresql, siMongodb, siSqlite, siRedis, siFirebase, siMariadb, siGooglecloud, siDocker, siKubernetes, siGit, siGithub, siJenkins, siVercel, siGithubactions, siGitlab, siNginx, siLinux, siWebpack, siGulp, siVite, siBabel, siNpm, siYarn, siBun, siKotlin, siAndroid, siJetpackcompose, siFlutter, siDart, siSwift, siCypress, siSelenium, siJest, siVitest, siJunit5, siAppium, siPostman } from "simple-icons";
 import type { SimpleIcon } from "simple-icons";
 
 type Technology = { name: string; icon?: string; devicon?: string; src?: string };
 type TechnologyGroup = { category: string; items: Technology[] };
-const iconLibrary = simpleIcons as unknown as Record<string, SimpleIcon | undefined>;
+const iconLibrary: Record<string, SimpleIcon> = { ${names.join(", ")} };
 const tech = (name: string, icon?: string, devicon?: string, src?: string): Technology => ({ name, icon, devicon, src });
 
 const groups: TechnologyGroup[] = [
@@ -28,7 +28,7 @@ const groups: TechnologyGroup[] = [
   { category: "Databases", items: [
     tech("MySQL", "siMysql"), tech("PostgreSQL", "siPostgresql"), tech("MongoDB", "siMongodb"),
     tech("SQLite", "siSqlite"), tech("Redis", "siRedis"), tech("Microsoft SQL Server", undefined, "devicon-microsoftsqlserver-plain colored"),
-    tech("Firebase", "siFirebase"), tech("Cloudflare D1", "siCloudflare"), tech("MariaDB", "siMariadb")
+    tech("Firebase", "siFirebase"), tech("Firebase Firestore", "siFirebase"), tech("Cloudflare D1", "siCloudflare"), tech("MariaDB", "siMariadb")
   ]},
   { category: "Cloud & DevOps", items: [
     tech("AWS", undefined, "devicon-amazonwebservices-plain-wordmark colored"), tech("Microsoft Azure", undefined, "devicon-azure-plain colored"), tech("Google Cloud", "siGooglecloud"),
