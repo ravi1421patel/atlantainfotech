@@ -17,10 +17,14 @@ const whyChoose=[
 ["Practical technology choices","We select tools and platforms according to project context rather than adding complexity without a reason."]
 ];
 const projects=[
-{title:"E-commerce storefront",category:"E-commerce",description:"A responsive shopping journey with product discovery, category browsing and a streamlined mobile checkout experience.",tags:["Next.js","React","TypeScript"]},
-{title:"Healthcare appointment app",category:"Healthcare mobile app",description:"A patient-friendly experience for managing appointments, care plans and everyday health information.",tags:["Kotlin","Android","REST API"]},
-{title:"Learning management portal",category:"Education platform",description:"A connected learning space for courses, assignments, progress tracking and daily practice.",tags:["React","Node.js","PostgreSQL"]},
-{title:"Business analytics workspace",category:"Analytics dashboard",description:"A clear operational workspace bringing business metrics, activity and decision-ready insights together.",tags:["React","Python","Data visualization"]}
+{title:"E-commerce Shopping Experience",category:"E-commerce",description:"A responsive storefront concept with product discovery, category browsing, product details and a smooth cart journey.",tags:["Next.js","React","TypeScript"]},
+{title:"Healthcare Patient Experience",category:"Healthcare",description:"A patient-facing experience for discovering care services, booking appointments and reviewing personal health information.",tags:["Kotlin","Android","REST API"]},
+{title:"Online Learning Platform",category:"Education",description:"A learning experience for exploring courses, continuing lessons, completing quizzes and tracking learning progress.",tags:["React","Node.js","PostgreSQL"]},
+{title:"Business Analytics Experience",category:"Business Analytics",description:"A data exploration experience for reviewing business performance, trends, reports and decision-ready insights.",tags:["React","Python","Data visualization"]},
+{title:"Android Mobile Application",category:"Android App Development",description:"A mobile-first application concept with daily activities, learning challenges, rewards and a clear personal progress journey.",tags:["Kotlin","Jetpack Compose","Firebase"]},
+{title:"Corporate Website Experience",category:"Web Development",description:"A responsive corporate website concept with service discovery, company information, project enquiries and clear conversion paths.",tags:["Next.js","Tailwind CSS","TypeScript"]},
+{title:"Customer Relationship Platform",category:"CRM Development",description:"A customer-focused CRM concept for lead capture, contact records, sales opportunities, follow-ups and communication history.",tags:["React","Node.js","PostgreSQL"]},
+{title:"Business Operations Platform",category:"ERP Development",description:"A connected ERP concept for inventory, purchasing, order fulfilment and finance workflows across business teams.",tags:["Laravel","MySQL","REST API"]}
 ];
 const processSteps=[
 ["01","Requirement analysis","Understand the business context, users, requirements and constraints."],
