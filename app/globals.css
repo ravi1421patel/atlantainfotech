@@ -443,3 +443,25 @@ button,a{-webkit-tap-highlight-color:transparent}
 @media(max-width:820px){.hero-carousel{height:auto;min-height:600px}.hero-carousel-content{padding-block:85px 140px}.hero-carousel-controls{left:21px;bottom:28px}.why-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.expertise-layout,.faq-layout,.contact-home-grid{grid-template-columns:1fr;gap:32px}.process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.hero-carousel{min-height:590px}.hero-carousel-overlay{background:linear-gradient(90deg,rgba(5,18,38,.91),rgba(7,26,52,.72)),linear-gradient(0deg,rgba(5,18,38,.45),transparent 55%)}.hero-carousel-content{padding-block:68px 145px}.hero-carousel h1{font-size:clamp(36px,9vw,48px);margin:16px 0}.hero-carousel p{font-size:14px}.hero-carousel-controls{left:18px;bottom:23px;gap:10px}.hero-arrow{width:36px;height:36px}.hero-pause{font-size:10px}.service-photo-card{min-height:230px;padding:21px}.why-grid,.technology-grid,.portfolio-preview-grid,.process-grid{grid-template-columns:1fr}.portfolio-preview-image{height:190px}.portfolio-preview-content>p{min-height:0}.process-card{min-height:0}.faq-list summary{font-size:13px}.contact-home-grid{gap:26px}.contact-home-form .contact-form{padding:20px}.developer-intro{margin-bottom:38px!important}}
 @media(prefers-reduced-motion:reduce){.hero-carousel-image,.hero-carousel-copy{animation:none}.hero-arrow,.hero-indicator,.hero-pause,.service-photo-card,.portfolio-preview-card,.industry-card{transition:none}}
+
+
+/* Technology stack: accessible, logo-first brand grid */
+.technology-section{background:linear-gradient(180deg,#fff 0%,#f7f9fc 100%)}
+.technology-section .section-title{margin-bottom:36px}
+.technology-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.technology-card{min-width:0;padding:24px;border:1px solid #e3eaf3;border-radius:14px;background:rgba(255,255,255,.94);box-shadow:0 10px 30px rgba(16,42,79,.045);transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+.technology-card:hover{transform:translateY(-3px);border-color:#c9d9ef;box-shadow:0 16px 34px rgba(16,42,79,.085)}
+.technology-card h3{font-size:14px;letter-spacing:.01em;margin:0 0 19px;padding-bottom:13px;border-bottom:1px solid #edf1f6;color:#183253}
+.technology-logo-grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(54px,1fr));gap:11px}
+.technology-logo-item{min-width:0;display:flex;justify-content:center}
+.technology-logo{position:relative;width:54px;height:54px;display:grid;place-items:center;border:1px solid #edf1f6;border-radius:11px;background:#fbfcfe;color:#263e5e;cursor:help;outline:none;transition:transform .2s ease,border-color .2s ease,background .2s ease,box-shadow .2s ease}
+.technology-logo svg{width:29px;height:29px;display:block;max-width:29px;max-height:29px}
+.technology-logo:hover,.technology-logo:focus-visible{transform:translateY(-3px);border-color:#b9d1f3;background:#fff;box-shadow:0 8px 18px rgba(40,120,240,.12);z-index:3}
+.technology-logo:focus-visible{outline:3px solid rgba(40,120,240,.28);outline-offset:3px}
+.technology-logo:after{content:attr(data-tooltip);position:absolute;left:50%;bottom:calc(100% + 9px);transform:translate(-50%,4px);padding:6px 9px;border-radius:6px;background:#0b1d36;color:#fff;font-size:10px;line-height:1.2;font-weight:700;white-space:nowrap;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .16s ease,transform .16s ease;box-shadow:0 6px 16px rgba(5,17,36,.18)}
+.technology-logo:hover:after,.technology-logo:focus-visible:after{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.technology-note{text-align:center;color:var(--muted);font-size:12px;margin:24px 0 0}
+@media(max-width:1100px){.technology-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.technology-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.technology-card{padding:17px}.technology-logo-grid{grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:8px}.technology-logo{width:46px;height:46px}.technology-logo svg{width:25px;height:25px}}
+@media(max-width:420px){.technology-grid{grid-template-columns:1fr}.technology-logo-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.technology-card,.technology-logo,.technology-logo:after{transition:none}}
