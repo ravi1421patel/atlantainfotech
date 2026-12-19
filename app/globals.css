@@ -298,3 +298,21 @@ button,a{-webkit-tap-highlight-color:transparent}
   .services-showcase .service-grid{gap:16px}
   .services-showcase .service-card{min-height:235px;padding:21px;border-radius:11px}
 }
+
+
+/* Minimal service cards: centered copy, no icon or index */
+.services-showcase .service-card{
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+.services-showcase .service-card h3,
+.services-showcase .service-card p{
+  width:100%;
+  max-width:38ch;
+  text-align:center;
+}
+.services-showcase .service-card h3{margin:0 0 10px}
+.services-showcase .service-card-overlay{
+  background:linear-gradient(0deg,rgba(5,17,36,.72),rgba(5,17,36,.58));
+}
