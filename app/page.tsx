@@ -2,6 +2,7 @@ import Link from "next/link";
 import SectionTitle from "@/components/section-title";
 import HeroSlideshow from "@/components/hero-slideshow";
 import ContactForm from "@/components/contact-form";
+import TechnologyStack from "@/components/technology-stack";
 import { services } from "@/lib/data";
 import { localImage } from "@/lib/assets";
 
@@ -13,14 +14,6 @@ const whyChoose=[
 ["Transparent communication","Clear discussions, shared priorities and regular feedback help keep work aligned."],
 ["Ongoing technical support","We can continue helping with improvements, maintenance and technical changes after launch."],
 ["Practical technology choices","We select tools and platforms according to project context rather than adding complexity without a reason."]
-];
-const technologies=[
-{category:"Frontend",items:["HTML5","CSS3","JavaScript","TypeScript","React","Next.js","Angular","Vue.js","Tailwind CSS","Bootstrap","Webpack","Gulp"]},
-{category:"Backend",items:["Node.js","Express.js","PHP","Laravel","Python","Django","REST APIs","GraphQL","Cloudflare Workers"]},
-{category:"Mobile development",items:["Kotlin","Java","Android SDK","Jetpack Compose","Flutter","Dart","React Native","Swift","Firebase Cloud Messaging"]},
-{category:"Databases",items:["MySQL","PostgreSQL","SQLite","Cloudflare D1","MongoDB","Redis","MariaDB","Microsoft SQL Server","Firebase Firestore"]},
-{category:"Cloud & DevOps",items:["Cloudflare","Amazon Web Services","Google Cloud","Vercel","Docker","GitHub Actions","GitLab CI/CD","Nginx","Linux"]},
-{category:"Testing & quality",items:["Playwright","Cypress","Selenium","Jest","Vitest","JUnit","Appium","Postman","REST Assured"]}
 ];
 const projects=[
 {title:"Business website experience",category:"Web development",description:"A responsive business website concept with clear navigation, service discovery and enquiry journeys.",image:"/images/services/web-development.svg",tags:["Next.js","React","TypeScript"]},
@@ -68,11 +61,7 @@ return <main>
 <SectionTitle eyebrow="WHY ATLANTA INFOTECH" title="A considered approach to building useful technology" description="Good delivery is about more than writing code. It is about understanding the goal, making sound decisions and staying aligned throughout the work."/>
 <div className="value-grid why-grid">{whyChoose.map((item,index)=><article key={item[0]}><span className="value-index">{String(index+1).padStart(2,"0")}</span><h3>{item[0]}</h3><p>{item[1]}</p></article>)}</div>
 </div></section>
-<section className="section technology-section" id="technologies"><div className="container">
-<SectionTitle eyebrow="TECHNOLOGIES" title="A practical toolkit for modern products" description="We choose technologies according to the needs of the product, its users and the environment in which it will run."/>
-<div className="technology-grid">{technologies.map(group=><article className="technology-card" key={group.category}><h3>{group.category}</h3><div className="technology-tags">{group.items.map(item=><span key={item}>{item}</span>)}</div></article>)}</div>
-<p className="technology-note">The technology stack for each engagement is agreed during discovery and planning.</p>
-</div></section>
+<TechnologyStack/>
 <section className="section portfolio-showcase" id="portfolio"><div className="container">
 <SectionTitle eyebrow="PORTFOLIO & CAPABILITIES" title="Examples of the digital experiences we can create" description="Explore illustrative concepts across websites, mobile applications, business software and product interfaces."/>
 <div className="portfolio-preview-grid">{projects.map(project=><article className="portfolio-preview-card" key={project.title}>
