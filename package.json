@@ -12,7 +12,8 @@
     "next": "^15.5.7",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
-    "simple-icons": "^16.41.0"
+    "simple-icons": "^16.41.0",
+    "devicon": "^2.18.0"
   },
   "devDependencies": {
     "@types/node": "^22.15.30",
