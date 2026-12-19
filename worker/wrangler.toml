@@ -5,5 +5,5 @@ compatibility_date = "2026-12-19"
 [[d1_databases]]
 binding = "DB"
 database_name = "atlantainfotech"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "547a9c8f-ee0f-4b93-8e95-c670a36575d3"
 migrations_dir = "migrations"
