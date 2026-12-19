@@ -3,6 +3,7 @@ import SectionTitle from "@/components/section-title";
 import HeroSlideshow from "@/components/hero-slideshow";
 import ContactForm from "@/components/contact-form";
 import TechnologyStack from "@/components/technology-stack";
+import ProjectDeviceMockup from "@/components/project-device-mockup";
 import { services } from "@/lib/data";
 import { localImage } from "@/lib/assets";
 
@@ -16,10 +17,10 @@ const whyChoose=[
 ["Practical technology choices","We select tools and platforms according to project context rather than adding complexity without a reason."]
 ];
 const projects=[
-{title:"Business website experience",category:"Web development",description:"A responsive business website concept with clear navigation, service discovery and enquiry journeys.",image:"/images/services/web-development.svg",tags:["Next.js","React","TypeScript"]},
-{title:"Android application experience",category:"Mobile application",description:"A mobile product concept focused on straightforward navigation, useful screens and a consistent app experience.",image:"/images/services/android-development.svg",tags:["Kotlin","Jetpack Compose","Android"]},
-{title:"Business operations dashboard",category:"Custom software",description:"A dashboard concept for bringing operational information, filters and everyday workflows into one view.",image:"/images/services/custom-software.svg",tags:["React","APIs","Database design"]},
-{title:"Product interface system",category:"UI/UX design",description:"A product interface concept showing reusable patterns, considered layouts and responsive components.",image:"/images/services/ui-ux-design.svg",tags:["UI/UX","Prototyping","Design systems"]}
+{title:"E-commerce storefront",category:"E-commerce",description:"A responsive shopping journey with product discovery, category browsing and a streamlined mobile checkout experience.",tags:["Next.js","React","TypeScript"]},
+{title:"Healthcare appointment app",category:"Healthcare mobile app",description:"A patient-friendly experience for managing appointments, care plans and everyday health information.",tags:["Kotlin","Android","REST API"]},
+{title:"Learning management portal",category:"Education platform",description:"A connected learning space for courses, assignments, progress tracking and daily practice.",tags:["React","Node.js","PostgreSQL"]},
+{title:"Business analytics workspace",category:"Analytics dashboard",description:"A clear operational workspace bringing business metrics, activity and decision-ready insights together.",tags:["React","Python","Data visualization"]}
 ];
 const processSteps=[
 ["01","Requirement analysis","Understand the business context, users, requirements and constraints."],
@@ -64,8 +65,8 @@ return <main>
 <TechnologyStack/>
 <section className="section portfolio-showcase" id="portfolio"><div className="container">
 <SectionTitle eyebrow="PORTFOLIO & CAPABILITIES" title="Examples of the digital experiences we can create" description="Explore illustrative concepts across websites, mobile applications, business software and product interfaces."/>
-<div className="portfolio-preview-grid">{projects.map(project=><article className="portfolio-preview-card" key={project.title}>
-<div className="portfolio-preview-image"><img src={localImage(project.image)} alt="" aria-hidden="true" loading="lazy"/></div>
+<div className="portfolio-preview-grid">{projects.map((project,index)=><article className="portfolio-preview-card" key={project.title}>
+<div className="portfolio-preview-image portfolio-preview-device"><ProjectDeviceMockup title={project.title} category={project.category} variant={index} stack={project.tags}/></div>
 <div className="portfolio-preview-content"><span className="eyebrow">{project.category}</span><h3>{project.title}</h3><p>{project.description}</p><div className="technology-tags">{project.tags.map(tag=><span key={tag}>{tag}</span>)}</div></div>
 </article>)}</div>
 <p className="portfolio-disclaimer">These visuals are illustrative capability concepts, not representations of completed client engagements or verified customer results.</p>
