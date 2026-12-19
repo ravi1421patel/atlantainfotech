@@ -316,3 +316,11 @@ button,a{-webkit-tap-highlight-color:transparent}
 .services-showcase .service-card-overlay{
   background:linear-gradient(0deg,rgba(5,17,36,.72),rgba(5,17,36,.58));
 }
+
+
+/* Brighten service card artwork while keeping text legible */
+.services-showcase .service-card-image{opacity:.72;filter:saturate(1); }
+.services-showcase .service-card-overlay{
+  background:linear-gradient(0deg,rgba(5,17,36,.36),rgba(5,17,36,.29));
+}
+.services-showcase .service-card:hover .service-card-image{opacity:.82}
