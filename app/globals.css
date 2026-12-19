@@ -468,3 +468,7 @@ button,a{-webkit-tap-highlight-color:transparent}
 @media(prefers-reduced-motion:reduce){.technology-card,.technology-logo,.technology-logo:after{transition:none}}
 
 .technology-logo i{font-size:29px;line-height:1;display:block}.technology-logo img{display:block;width:42px;height:30px;object-fit:contain;max-width:42px;max-height:30px}@media(max-width:700px){.technology-logo i{font-size:25px}}
+
+
+/* Mobile portfolio detail pages: hide the snapshot sidebar to prevent content overlap. */
+@media(max-width:700px){.project-detail-layout .project-sidebar{display:none!important}}
