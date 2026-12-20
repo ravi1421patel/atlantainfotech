@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function Contact() {
   return (
     <main>
-      <section className="page-hero"><PageHeroImage image="/images/services/backend-api.svg" alt="Illustrative banner for contact"/><PageHeroImage image="/images/services/backend-api.svg" alt="Illustrative banner for contact"/>
+      <section className="page-hero"><PageHeroImage image="https://images.unsplash.com/photo-1758518730083-4c12527b6742?auto=format&fit=crop&w=2400&q=85" alt="Illustrative banner for contact"/>
         <div className="container">
           <span className="eyebrow eyebrow-light">CONTACT ATLANTA INFOTECH</span>
           <h1>Let’s start a <em>conversation.</em></h1>
