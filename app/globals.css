@@ -823,3 +823,21 @@ button,a{-webkit-tap-highlight-color:transparent}
 .article-category-line a{font-weight:700;color:var(--ink);text-decoration:none}
 .article-category-line a:hover{color:#1766ae;text-decoration:underline}
 @media(max-width:560px){.article-breadcrumb{padding-top:12px;padding-bottom:12px}.article-breadcrumb ol{gap:6px;font-size:11px}.article-breadcrumb [aria-current="page"]{max-width:38vw}.article-category-line{margin-bottom:18px}}
+
+
+/* Consistent horizontal breadcrumb layout */
+.article-breadcrumb{display:block;width:100%;min-width:0}
+.article-breadcrumb ol{display:flex!important;flex-direction:row!important;align-items:center;justify-content:flex-start;flex-wrap:wrap;column-gap:9px;row-gap:5px;list-style:none!important;margin:0!important;padding:0!important}
+.article-breadcrumb ol>li{display:inline-flex!important;flex:0 1 auto;align-items:center;float:none!important;min-width:0;list-style:none!important;margin:0!important;padding:0!important;line-height:1.5}
+.article-breadcrumb ol>li[aria-current="page"]{flex:0 1 auto;min-width:0;max-width:min(48vw,420px)}
+.article-breadcrumb ol>li[aria-current="page"]>span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.article-breadcrumb ol>li[aria-hidden="true"]{flex:0 0 auto;color:#9aa8ba}
+@media(max-width:560px){.article-breadcrumb ol{column-gap:6px;row-gap:4px}.article-breadcrumb ol>li[aria-current="page"]{max-width:38vw}}
+
+/* Contact form surface: white fields remain clear and readable */
+.contact-form{background:#edf4fc;border:1px solid #d6e4f5;border-radius:14px;padding:clamp(20px,3vw,32px);box-shadow:0 14px 36px rgba(16,45,82,.08)}
+.contact-form input,.contact-form textarea,.contact-form select{background:#fff}
+.contact-form .contact-submit{background:linear-gradient(100deg,#102d52,#2878f0);color:#fff;border:0;box-shadow:0 7px 18px rgba(16,45,82,.16)}
+.contact-form .contact-submit:hover:not(:disabled){background:linear-gradient(100deg,#2878f0,#625ee0)}
+.contact-form .contact-submit:focus-visible{outline:3px solid #6da9f5;outline-offset:3px}
+@media(max-width:560px){.contact-form{padding:21px}}
