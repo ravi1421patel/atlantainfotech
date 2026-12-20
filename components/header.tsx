@@ -3,7 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import Brand from "@/components/brand";
-const links=[["About Us","/about"],["Services","/services"],["Dedicated Developers","/dedicated-developers"],["Industries","/industries"],["Portfolio","/portfolio"],["Blog","/blog"],["Careers","/careers"]];
+const links=[["About Us","/about"],["Services","/services"],["Products","/products"],["Dedicated Developers","/dedicated-developers"],["Industries","/industries"],["Portfolio","/portfolio"],["Blog","/blog"],["Careers","/careers"]];
 export default function Header(){
 const [open,setOpen]=useState(false);const pathname=usePathname();
 return <header className="site-header"><div className="container nav-wrap"><Brand/>
