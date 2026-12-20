@@ -1,3 +1,4 @@
+import PageHeroImage from "@/components/page-hero-image";
 import type {Metadata} from "next";
 import Link from "next/link";
 import {portfolioProjects} from "@/lib/data";
@@ -26,7 +27,7 @@ function PortfolioFrontPage({project,index}:{project:(typeof portfolioProjects)[
 }
 
 export default function Portfolio(){return <main>
-<section className="page-hero"><div className="container"><span className="eyebrow eyebrow-light">PORTFOLIO</span><h1>Digital products.<br/><em>Designed for every screen.</em></h1><p>Explore 18 illustrative project concepts across websites, business platforms and enterprise applications.</p></div></section>
+<section className="page-hero"><PageHeroImage image="/images/services/ui-ux-design.svg" alt="Illustrative banner for portfolio"/><PageHeroImage image="/images/services/ui-ux-design.svg" alt="Illustrative banner for portfolio"/><div className="container"><span className="eyebrow eyebrow-light">PORTFOLIO</span><h1>Digital products.<br/><em>Designed for every screen.</em></h1><p>Explore 18 illustrative project concepts across websites, business platforms and enterprise applications.</p></div></section>
 <section className="section portfolio-catalogue"><div className="container">
 <div className="portfolio-intro"><div><span className="eyebrow">SELECTED CAPABILITIES</span><h2>One portfolio. Multiple technologies.</h2></div><p>Explore a full-page visual preview for every project. Select a project to see its concept and technology details.</p></div>
 <div className="portfolio-grid portfolio-device-grid">{portfolioProjects.map((project,index)=><Link className="portfolio-card portfolio-device-card" href={"/portfolio/"+project.slug} key={project.slug} aria-label={"View "+project.title+" project details"}>
