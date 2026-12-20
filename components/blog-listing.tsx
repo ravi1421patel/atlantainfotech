@@ -17,7 +17,7 @@ export default function BlogListing({posts}:{posts:BlogPost[]}){
     <div className="blog-filter-wrap" aria-label="Filter articles by category">
       <div className="blog-filter-heading"><strong>Explore by topic</strong><span>{filtered.length} {filtered.length===1?"article":"articles"}</span></div>
       <div className="blog-category-filters" role="group" aria-label="Article categories">
-        {categories.map(item=><button type="button" key={item} className={category===item?"blog-filter active":"blog-filter"} aria-pressed={category===item} onClick={()=>chooseCategory(item)}>{item}</button>)}
+        {categories.map(item=><button type="button" key={item} id={item==="All"?"all":item.toLowerCase().replace(/[^a-z0-9]+/g,"-")} className={category===item?"blog-filter active":"blog-filter"} aria-pressed={category===item} onClick={()=>chooseCategory(item)}>{item}</button>)}
       </div>
     </div>
     {visible.length>0?<div className="article-grid">
