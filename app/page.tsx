@@ -3,7 +3,6 @@ import SectionTitle from "@/components/section-title";
 import HeroSlideshow from "@/components/hero-slideshow";
 import ContactForm from "@/components/contact-form";
 import TechnologyStack from "@/components/technology-stack";
-import ProjectDeviceMockup from "@/components/project-device-mockup";
 import { services } from "@/lib/data";
 import { localImage } from "@/lib/assets";
 
@@ -15,16 +14,6 @@ const whyChoose=[
 ["Transparent communication","Clear discussions, shared priorities and regular feedback help keep work aligned."],
 ["Ongoing technical support","We can continue helping with improvements, maintenance and technical changes after launch."],
 ["Practical technology choices","We select tools and platforms according to project context rather than adding complexity without a reason."]
-];
-const projects=[
-{title:"E-commerce Shopping Experience",category:"E-commerce",description:"A responsive storefront concept with product discovery, category browsing, product details and a smooth cart journey.",tags:["Next.js","React","TypeScript"]},
-{title:"Healthcare Patient Experience",category:"Healthcare",description:"A patient-facing experience for discovering care services, booking appointments and reviewing personal health information.",tags:["Kotlin","Android","REST API"]},
-{title:"Online Learning Platform",category:"Education",description:"A learning experience for exploring courses, continuing lessons, completing quizzes and tracking learning progress.",tags:["React","Node.js","PostgreSQL"]},
-{title:"Business Analytics Experience",category:"Business Analytics",description:"A data exploration experience for reviewing business performance, trends, reports and decision-ready insights.",tags:["React","Python","Data visualization"]},
-{title:"Android Mobile Application",category:"Android App Development",description:"A mobile-first application concept with daily activities, learning challenges, rewards and a clear personal progress journey.",tags:["Kotlin","Jetpack Compose","Firebase"]},
-{title:"Corporate Website Experience",category:"Web Development",description:"A responsive corporate website concept with service discovery, company information, project enquiries and clear conversion paths.",tags:["Next.js","Tailwind CSS","TypeScript"]},
-{title:"Customer Relationship Platform",category:"CRM Development",description:"A customer-focused CRM concept for lead capture, contact records, sales opportunities, follow-ups and communication history.",tags:["React","Node.js","PostgreSQL"]},
-{title:"Business Operations Platform",category:"ERP Development",description:"A connected ERP concept for inventory, purchasing, order fulfilment and finance workflows across business teams.",tags:["Laravel","MySQL","REST API"]}
 ];
 const processSteps=[
 ["01","Requirement analysis","Understand the business context, users, requirements and constraints."],
@@ -67,15 +56,6 @@ return <main>
 <div className="value-grid why-grid">{whyChoose.map((item,index)=><article key={item[0]}><span className="value-index">{String(index+1).padStart(2,"0")}</span><h3>{item[0]}</h3><p>{item[1]}</p></article>)}</div>
 </div></section>
 <TechnologyStack/>
-<section className="section portfolio-showcase" id="portfolio"><div className="container">
-<SectionTitle eyebrow="PORTFOLIO & CAPABILITIES" title="Examples of the digital experiences we can create" description="Explore illustrative concepts across websites, mobile applications, business software and product interfaces."/>
-<div className="portfolio-preview-grid">{projects.map((project,index)=><article className="portfolio-preview-card" key={project.title}>
-<div className="portfolio-preview-image portfolio-preview-device"><ProjectDeviceMockup title={project.title} category={project.category} variant={index} stack={project.tags}/></div>
-<div className="portfolio-preview-content"><span className="eyebrow">{project.category}</span><h3>{project.title}</h3><p>{project.description}</p><div className="technology-tags">{project.tags.map(tag=><span key={tag}>{tag}</span>)}</div></div>
-</article>)}</div>
-<p className="portfolio-disclaimer">These visuals are illustrative capability concepts, not representations of completed client engagements or verified customer results.</p>
-<p className="section-action"><Link className="text-link" href="/portfolio">Explore portfolio concepts →</Link></p>
-</div></section>
 <section className="section process-section" id="process"><div className="container">
 <SectionTitle eyebrow="OUR DEVELOPMENT PROCESS" title="A clear path from first conversation to ongoing support" description="The process is adapted to each project, with clear checkpoints for decisions, feedback and quality."/>
 <ol className="process-grid">{processSteps.map(step=><li className="process-card" key={step[0]}><span className="process-number">{step[0]}</span><h3>{step[1]}</h3><p>{step[2]}</p></li>)}</ol>
