@@ -1,5 +1,5 @@
-import type {Metadata} from "next";
-import Link from "next/link";
-import {blogPosts} from "@/lib/blog";
+import type { Metadata } from "next";
+import BlogListing from "@/components/blog-listing";
+import { allBlogPosts } from "@/lib/blog-data";
 export const metadata:Metadata={title:"Insights & Blog",description:"Practical insights on web development, mobile apps, SaaS products, custom software, UI/UX and quality engineering.",openGraph:{title:"Insights & Blog | Atlanta Infotech",description:"Ideas and practical guidance for planning and building better digital products.",type:"website"}};
-export default function Blog(){return <main><section className="section related-section"><div className="container"><div className="section-title"><span className="eyebrow">ATLANTA INFOTECH INSIGHTS</span><h1>Insights to help plan your next project</h1><p>In-depth articles, practical checklists and ideas for building better digital products.</p></div><div className="article-grid">{blogPosts.map(post=><article className="article-card" key={post.slug}><Link href={"/blog/"+post.slug} className="article-card-link" aria-label={"Read "+post.title}><div className="article-art"><img src={post.image} alt={post.imageAlt} loading="lazy"/></div><div className="article-body"><span className="eyebrow">{post.category}</span><h2>{post.title}</h2><p>{post.excerpt}</p><div className="article-meta"><time dateTime={post.date}>{new Date(post.date+"T12:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"})}</time><span> · {post.readTime}</span></div><span className="text-link">Read article ↗</span></div></Link></article>)}</div></div></section></main>;}
+export default function Blog(){return <BlogListing posts={allBlogPosts}/>;}
