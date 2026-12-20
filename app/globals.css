@@ -886,3 +886,18 @@ button,a{-webkit-tap-highlight-color:transparent}
 .services-showcase .service-grid .service-photo-card:hover .service-card-overlay{
   background:linear-gradient(135deg,rgba(255,255,255,.38),rgba(232,242,255,.58))!important;
 }
+
+/* Dark contrast treatment scoped to the blog listing page only */
+.blog-listing-page .related-section{background:linear-gradient(135deg,#081a33 0%,#102b4d 100%);color:#fff}
+.blog-listing-page .section-title h1{color:#fff}
+.blog-listing-page .section-title p{color:#c3d0e2}
+.blog-listing-page .section-title .eyebrow{color:#8fc5ff}
+.blog-listing-page .blog-filter-wrap{border-color:#ffffff30}
+.blog-listing-page .blog-filter-heading{color:#fff}
+.blog-listing-page .blog-filter-heading>span{color:#c3d0e2}
+.blog-listing-page .blog-filter{background:#183452;border-color:#ffffff35;color:#e8f1fb}
+.blog-listing-page .blog-filter:hover{background:#24496f;border-color:#8fc5ff;color:#fff}
+.blog-listing-page .blog-filter.active{background:#fff;border-color:#fff;color:#0b2342}
+.blog-listing-page .blog-filter:focus-visible{outline-color:#8fc5ff}
+.blog-listing-page .blog-load-more>span,.blog-listing-page .blog-empty{color:#c3d0e2}
+
