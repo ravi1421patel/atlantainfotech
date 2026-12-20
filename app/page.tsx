@@ -2,7 +2,6 @@ import Link from "next/link";
 import SectionTitle from "@/components/section-title";
 import HeroSlideshow from "@/components/hero-slideshow";
 import ContactForm from "@/components/contact-form";
-import TechnologyStack from "@/components/technology-stack";
 import { services } from "@/lib/data";
 import { localImage } from "@/lib/assets";
 
@@ -55,7 +54,6 @@ return <main>
 <SectionTitle eyebrow="WHY ATLANTA INFOTECH" title="A considered approach to building useful technology" description="Good delivery is about more than writing code. It is about understanding the goal, making sound decisions and staying aligned throughout the work."/>
 <div className="value-grid why-grid">{whyChoose.map((item,index)=><article key={item[0]}><span className="value-index">{String(index+1).padStart(2,"0")}</span><h3>{item[0]}</h3><p>{item[1]}</p></article>)}</div>
 </div></section>
-<TechnologyStack/>
 <section className="section process-section" id="process"><div className="container">
 <SectionTitle eyebrow="OUR DEVELOPMENT PROCESS" title="A clear path from first conversation to ongoing support" description="The process is adapted to each project, with clear checkpoints for decisions, feedback and quality."/>
 <ol className="process-grid">{processSteps.map(step=><li className="process-card" key={step[0]}><span className="process-number">{step[0]}</span><h3>{step[1]}</h3><p>{step[2]}</p></li>)}</ol>
