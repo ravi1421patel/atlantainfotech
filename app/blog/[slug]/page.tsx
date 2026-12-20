@@ -1,7 +1,6 @@
 import type {Metadata} from "next";
 import Link from "next/link";
 import {notFound} from "next/navigation";
-import {blogPosts,getBlogPost} from "@/lib/blog";
 import {allBlogPosts} from "@/lib/blog-data";
 import {servicePromotions} from "@/lib/blog-marketing";
 import ShareArticle from "@/components/share-article";
