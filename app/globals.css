@@ -851,3 +851,38 @@ button,a{-webkit-tap-highlight-color:transparent}
 .services-showcase .service-card p{color:rgba(255,255,255,.97);text-shadow:0 1px 8px rgba(5,20,42,.45)}
 .services-showcase .service-card:hover .service-card-image{opacity:1;filter:saturate(1.12) brightness(1.1)}
 .services-showcase .service-card:hover .service-card-overlay{background:linear-gradient(180deg,rgba(12,35,68,.06) 0%,rgba(12,35,68,.13) 55%,rgba(12,35,68,.42) 100%)}
+
+
+/* Final homepage service-card palette: light surfaces, visible artwork and dark text */
+.services-showcase .service-grid .service-photo-card{
+  background:linear-gradient(145deg,#f4f8ff 0%,#e8f1ff 58%,#dceaff 100%)!important;
+  border:1px solid #d3e2f5;
+  box-shadow:0 8px 24px rgba(35,75,125,.09);
+}
+.services-showcase .service-grid .service-photo-card .service-card-image{
+  opacity:.24!important;
+  filter:saturate(1.08) brightness(1.12)!important;
+}
+.services-showcase .service-grid .service-photo-card .service-card-overlay{
+  background:linear-gradient(135deg,rgba(255,255,255,.48),rgba(232,242,255,.68))!important;
+}
+.services-showcase .service-grid .service-photo-card .service-card-copy{max-width:36ch}
+.services-showcase .service-grid .service-photo-card h3{
+  color:#16365f!important;
+  text-shadow:none!important;
+}
+.services-showcase .service-grid .service-photo-card p{
+  color:#49617f!important;
+  text-shadow:none!important;
+}
+.services-showcase .service-grid .service-photo-card:hover{
+  border-color:#a9c5e8;
+  box-shadow:0 14px 32px rgba(35,75,125,.14);
+}
+.services-showcase .service-grid .service-photo-card:hover .service-card-image{
+  opacity:.32!important;
+  filter:saturate(1.12) brightness(1.14)!important;
+}
+.services-showcase .service-grid .service-photo-card:hover .service-card-overlay{
+  background:linear-gradient(135deg,rgba(255,255,255,.38),rgba(232,242,255,.58))!important;
+}
