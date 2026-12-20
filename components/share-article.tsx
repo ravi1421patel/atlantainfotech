@@ -1,5 +1,5 @@
 "use client";
-import {useState} from "react";
+import {useEffect,useState} from "react";
 import {siFacebook,siLinkedin,siWhatsapp,siX} from "simple-icons";
 
 function BrandIcon({path}:{path:string}) {
@@ -8,7 +8,8 @@ function BrandIcon({path}:{path:string}) {
 
 export default function ShareArticle({title}:{title:string}) {
   const [copied,setCopied]=useState(false);
-  const url=typeof window!=="undefined"?window.location.href:"";
+  const [url,setUrl]=useState("");
+  useEffect(()=>{setUrl(window.location.href);},[]);
   const u=encodeURIComponent(url);
   const t=encodeURIComponent(title);
   const copy=async()=>{
