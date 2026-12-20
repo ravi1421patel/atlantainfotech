@@ -1,7 +1,10 @@
-import {localImage} from "@/lib/assets";
-
 export default function PageHeroImage({image,alt}:{image:string;alt:string}) {
-  return <div className="page-hero-visual" aria-hidden="true">
-    <img src={localImage(image)} alt={alt} />
-  </div>;
+  const src = image.startsWith("https://images.unsplash.com/")
+    ? image
+    : image;
+  return (
+    <div className="page-hero-visual">
+      <img src={src} alt={alt} />
+    </div>
+  );
 }
