@@ -755,3 +755,12 @@ button,a{-webkit-tap-highlight-color:transparent}
 .pf-generic{background:#edf2fb}.pf-generic-art{height:80%;border-radius:7px;background:linear-gradient(145deg,#d9e4f5,#a9bfdc);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#24476f}.pf-generic-art span{font-size:clamp(24px,4vw,56px)}.pf-generic-art strong{font-size:clamp(12px,1.5vw,21px)}.pf-generic-art small{font-size:clamp(5px,.55vw,8px)}
 .portfolio-device-thumb{aspect-ratio:16/9}
 @media(max-width:560px){.pf-shop-hero,.pf-health,.pf-learn,.pf-food,.pf-travel,.pf-fitness,.pf-finance,.pf-news,.pf-generic{gap:3%;padding-left:4%;padding-right:4%}.pf-workspace aside{padding:10% 8%}.pf-workspace aside i{font-size:5px}}
+
+/* Inner-page visual banners */
+.page-hero,.project-detail-hero{isolation:isolate;}
+.page-hero .container,.project-detail-hero .container{position:relative;z-index:2;}
+.page-hero-visual{position:absolute;z-index:1;right:max(4vw,calc((100vw - 1180px)/2));top:50%;transform:translateY(-50%);width:min(34%,420px);height:82%;display:flex;align-items:center;justify-content:center;overflow:hidden;border:1px solid #ffffff24;border-radius:22px;background:linear-gradient(145deg,#ffffff14,#ffffff05);box-shadow:0 22px 60px #020c1e44;}
+.page-hero-visual img{width:100%;height:100%;object-fit:contain;padding:22px;filter:drop-shadow(0 18px 22px #020c1e30);}
+.page-hero:after,.project-detail-hero:after{content:"";position:absolute;z-index:0;right:0;top:0;width:55%;height:100%;background:linear-gradient(90deg,transparent,#2878f012);pointer-events:none;}
+@media(max-width:820px){.page-hero-visual{right:22px;width:30%;height:66%;opacity:.62}.page-hero .container,.project-detail-hero .container{max-width:100%;}.page-hero h1,.page-hero p,.project-detail-hero h1,.project-detail-hero p{max-width:68%;}}
+@media(max-width:560px){.page-hero-visual{right:14px;width:34%;height:58%;border-radius:13px;opacity:.42}.page-hero-visual img{padding:8px}.page-hero h1,.page-hero p,.project-detail-hero h1,.project-detail-hero p{max-width:100%;}.page-hero{padding-right:0}.page-hero .container,.project-detail-hero .container{z-index:2;}}
