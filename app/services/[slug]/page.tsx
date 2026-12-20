@@ -23,21 +23,15 @@ export default async function Detail({ params }: P) {
   const service = services.find((item) => item.slug === slug);
   if (!service) notFound();
 
-  const bannerImage = slug.includes("android")
-    ? "/images/services/android-development.svg"
-    : slug.includes("api")
-      ? "/images/services/backend-api.svg"
+  const bannerImage = slug.includes("android") || slug.includes("ui")
+    ? "https://images.unsplash.com/photo-1758873268745-dd2cf0d677b5?auto=format&fit=crop&w=2400&q=85"
+    : slug.includes("api") || slug.includes("cloud")
+      ? "https://images.unsplash.com/photo-1758691737212-3eebbc8f84ed?auto=format&fit=crop&w=2400&q=85"
       : slug.includes("qa")
-        ? "/images/services/qa-testing.svg"
-        : slug.includes("cloud")
-          ? "/images/services/cloud-deployment.svg"
-          : slug.includes("ui")
-            ? "/images/services/ui-ux-design.svg"
-            : slug.includes("dedicated")
-              ? "/images/services/dedicated-developers.svg"
-              : slug.includes("custom")
-                ? "/images/services/custom-software.svg"
-                : "/images/services/web-development.svg";
+        ? "https://images.unsplash.com/photo-1758873269317-51888e824b28?auto=format&fit=crop&w=2400&q=85"
+        : slug.includes("dedicated") || slug.includes("custom")
+          ? "https://images.unsplash.com/photo-1758518730083-4c12527b6742?auto=format&fit=crop&w=2400&q=85"
+          : "https://images.unsplash.com/photo-1758873268745-dd2cf0d677b5?auto=format&fit=crop&w=2400&q=85";
 
   return (
     <main>
