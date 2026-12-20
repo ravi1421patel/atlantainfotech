@@ -68,7 +68,7 @@ return <main>
 </div></section>
 <section className="section contact-home-section" id="project-enquiry"><div className="container contact-home-grid">
 <div className="contact-home-copy"><span className="eyebrow eyebrow-light">START A PROJECT</span><h2>Tell us what you are looking to build.</h2><p>Share a few details about your project. We will use your enquiry to understand the requirement and discuss possible next steps.</p>
-<div className="contact-home-links"><a href="mailto:ravi1421patel@gmail.com">Email: Click here</a><a href="https://wa.me/917405479504" target="_blank" rel="noreferrer">WhatsApp: Click here</a></div></div>
+</div>
 <div className="contact-home-form"><ContactForm/></div>
 </div></section>
 </main>;
