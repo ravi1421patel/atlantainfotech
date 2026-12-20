@@ -1,4 +1,4 @@
-export const servicePromotions = {
+export const servicePromotions: Record<string, { label: string; summary: string; link: string; cta: string }> = {
   "choosing-the-right-web-technology": { label: "Websites & web applications", summary: "Plan a business website, customer portal or web application around the people who will use it and the outcomes your business needs.", link: "/services/web-development", cta: "Explore web development" },
   "planning-an-android-app": { label: "Android, iOS & cross-platform apps", summary: "Turn your app idea into a focused product plan, from user journeys and interface design to development, integrations and release testing.", link: "/services/android-app-development", cta: "Explore mobile app development" },
   "quality-engineering": { label: "Software testing & release confidence", summary: "Build quality into every stage with practical test planning, functional validation, automation and release checks.", link: "/services/qa-testing", cta: "Explore QA & testing" },
@@ -16,4 +16,4 @@ export const marketingPillars = [
   { title: "Mobile app development", description: "Android, iOS and cross-platform app planning, design, engineering and testing.", href: "/services/android-app-development" },
   { title: "SaaS application development", description: "Cloud-based products, business platforms, APIs and scalable application foundations.", href: "/services/custom-software-development" },
   { title: "Web products & digital solutions", description: "Purpose-built digital tools and product experiences for real business and customer needs.", href: "/products" }
-] as const;
+];
